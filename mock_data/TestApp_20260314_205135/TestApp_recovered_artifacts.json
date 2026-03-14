@@ -1,0 +1,23 @@
+{
+    "chat-001": {
+        "conversation_id": "chat-001",
+        "title": "Understanding Forensics",
+        "creation_time": 1710000020,
+        "messages": [
+            {
+                "timestamp": 1710000000,
+                "role": "user",
+                "content": "What is digital forensics?",
+                "forensic_source": "c:\\Users\\sreya\\OneDrive\\Desktop\\project5\\mock_data\\IndexedDB\\0001.ldb",
+                "extraction_method": "regex_heuristic"
+            },
+            {
+                "timestamp": 1710000020,
+                "role": "assistant",
+                "content": "Digital forensics is the recovery and investigation of material found in digital devices.",
+                "forensic_source": "c:\\Users\\sreya\\OneDrive\\Desktop\\project5\\mock_data\\IndexedDB\\0001.ldb",
+                "extraction_method": "regex_heuristic"
+            }
+        ]
+    }
+}

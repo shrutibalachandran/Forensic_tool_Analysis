@@ -1,0 +1,36 @@
+2026-03-14 20:55:49,880 - [INFO] - ForensicPipeline - Initializing forensic extraction pipeline...
+2026-03-14 20:55:49,880 - [INFO] - ForensicPipeline - Step 1: Application Detection initialized.
+2026-03-14 20:55:49,880 - [INFO] - application_detection.detector - Starting detection of LLM desktop applications...
+2026-03-14 20:55:49,880 - [INFO] - application_detection.detector - [Claude] Detected installation at: C:\Users\sreya\AppData\Roaming\Claude
+2026-03-14 20:55:49,880 - [INFO] - application_detection.detector - Application detection complete. Found 1 application(s).
+2026-03-14 20:55:49,880 - [INFO] - ForensicPipeline - Step 2: Path Loading initialized.
+2026-03-14 20:55:49,880 - [INFO] - path_loader.loader - Loading artifact storage paths for 1 detected application(s)...
+2026-03-14 20:55:49,881 - [INFO] - path_loader.loader - [Claude] Resolved IndexedDB path: C:\Users\sreya\AppData\Roaming\Claude\IndexedDB
+2026-03-14 20:55:49,881 - [INFO] - path_loader.loader - [Claude] Resolved Cache path: C:\Users\sreya\AppData\Roaming\Claude\Cache\Cache_Data
+2026-03-14 20:55:49,881 - [INFO] - path_loader.loader - Path loading complete.
+2026-03-14 20:55:49,881 - [INFO] - ForensicPipeline - Targeting active extraction on Claude
+2026-03-14 20:55:49,881 - [INFO] - ForensicPipeline - Scanning IndexedDB: C:\Users\sreya\AppData\Roaming\Claude\IndexedDB
+2026-03-14 20:55:49,881 - [INFO] - ForensicPipeline - Scanning Cache: C:\Users\sreya\AppData\Roaming\Claude\Cache\Cache_Data
+2026-03-14 20:55:49,881 - [INFO] - directory_scanner.scanner - Initiating scan of IndexedDB directory: C:\Users\sreya\AppData\Roaming\Claude\IndexedDB
+2026-03-14 20:55:49,883 - [INFO] - directory_scanner.scanner - Discovered 2 LevelDB files.
+2026-03-14 20:55:49,883 - [INFO] - directory_scanner.scanner - Initiating scan of Cache directory: C:\Users\sreya\AppData\Roaming\Claude\Cache\Cache_Data
+2026-03-14 20:55:49,886 - [INFO] - directory_scanner.scanner - Discovered 228 Cache files.
+2026-03-14 20:55:49,887 - [INFO] - leveldb_parser.parser - Initiating binary parsing of 2 LevelDB file(s)...
+2026-03-14 20:55:49,887 - [INFO] - leveldb_parser.parser - LevelDB parsing complete. Extracted 0 potential raw artifacts.
+2026-03-14 20:55:49,887 - [INFO] - cache_parser.parser - Initiating binary parsing of 228 Cache file(s)...
+2026-03-14 20:55:49,938 - [ERROR] - cache_parser.parser - Permission denied reading Cache file, bypass failed: C:\Users\sreya\AppData\Roaming\Claude\Cache\Cache_Data\data_0
+2026-03-14 20:55:49,940 - [ERROR] - cache_parser.parser - Permission denied reading Cache file, bypass failed: C:\Users\sreya\AppData\Roaming\Claude\Cache\Cache_Data\data_1
+2026-03-14 20:55:49,942 - [ERROR] - cache_parser.parser - Permission denied reading Cache file, bypass failed: C:\Users\sreya\AppData\Roaming\Claude\Cache\Cache_Data\data_2
+2026-03-14 20:55:49,942 - [ERROR] - cache_parser.parser - Permission denied reading Cache file, bypass failed: C:\Users\sreya\AppData\Roaming\Claude\Cache\Cache_Data\data_3
+2026-03-14 20:55:50,350 - [ERROR] - cache_parser.parser - Permission denied reading Cache file, bypass failed: C:\Users\sreya\AppData\Roaming\Claude\Cache\Cache_Data\index
+2026-03-14 20:55:50,350 - [INFO] - cache_parser.parser - Cache parsing complete. Extracted 2 potential raw artifacts.
+2026-03-14 20:55:50,350 - [INFO] - json_carver.carver - Initiating JSON carving on 0 raw heuristic blocks...
+2026-03-14 20:55:50,351 - [INFO] - json_carver.carver - JSON carving complete. Successfully recovered 0 structurally valid JSON objects.
+2026-03-14 20:55:50,351 - [INFO] - json_carver.carver - Initiating JSON carving on 2 raw heuristic blocks...
+2026-03-14 20:55:50,351 - [INFO] - json_carver.carver - JSON carving complete. Successfully recovered 0 structurally valid JSON objects.
+2026-03-14 20:55:50,351 - [INFO] - artifact_merger.merger - No artifacts available to merge.
+2026-03-14 20:55:50,351 - [INFO] - conversation_reconstructor.reconstructor - Reconstructing conversations from 0 individual artifacts...
+2026-03-14 20:55:50,351 - [INFO] - conversation_reconstructor.reconstructor - Successfully reconstructed 0 distinct conversation thread(s).
+2026-03-14 20:55:50,351 - [WARNING] - report_generator.generator - No conversation data provided to generate reports for Claude.
+2026-03-14 20:55:50,351 - [INFO] - ForensicPipeline - Extraction pipeline completed successfully for Claude.
+2026-03-14 20:55:50,351 - [INFO] - ForensicPipeline - Forensic pipeline shutdown.
